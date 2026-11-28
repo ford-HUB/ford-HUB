@@ -1,4 +1,4 @@
-# 👋 Hi there, I'm Cris Dyford Bonghanoy
+# 👋 Hi there, I'm Jaaay
 
 **Full Stack Developer · Backend & AI** · Cebu, Philippines 🇵🇭
 
