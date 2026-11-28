@@ -1,4 +1,4 @@
-# 👋 Hi there, I'm Dev Clark
+# 👋 Hi there, I'm Dev Imee!
 
 **Full Stack Developer · Backend & AI** · Cebu, Philippines 🇵🇭
 
