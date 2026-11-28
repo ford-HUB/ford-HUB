@@ -1,4 +1,4 @@
-# 👋 Hi there, I'm Jaaay
+# 👋 Hi there, I'm Dev Clark
 
 **Full Stack Developer · Backend & AI** · Cebu, Philippines 🇵🇭
 
