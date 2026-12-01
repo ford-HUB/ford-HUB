@@ -1,4 +1,4 @@
-# 👋 Hi there, I'm Dev Imee!
+# 👋 Hi there, I'm Cris!
 
 **Full Stack Developer · Backend & AI** · Cebu, Philippines 🇵🇭
 
